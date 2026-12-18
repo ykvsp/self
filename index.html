@@ -3,54 +3,314 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="author" content="Vishnu">
 <meta name="description" content="Portfolio and resume of a Software Engineer and Senior Site Reliability Engineer specializing in cloud, AWS, Python, automation and resilient systems.">
-<title>Vishnu — Software Engineer & Senior SRE</title>
+<title>Vishnu — Software Engineer &amp; Senior SRE</title>
+
+<!-- Social previews -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vishnu — Software Engineer &amp; Senior SRE">
+<meta property="og:description" content="Cloud, AWS, Python, automation and resilient systems. Portfolio and resume.">
+<meta name="twitter:card" content="summary">
+
+<!-- Inline favicon: avoids a /favicon.ico 404 and an extra request -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='46' font-size='40' font-family='Arial,sans-serif' font-weight='800' text-anchor='middle' fill='%2367e8c1'%3EV%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vishnu",
+  "jobTitle": "Senior Site Reliability Engineer",
+  "sameAs": ["https://github.com/vishnusripranav08july2002-beep"],
+  "knowsAbout": ["Site Reliability Engineering", "AWS", "Python", "Observability", "Infrastructure as Code", "FedRAMP"]
+}
+</script>
+
 <style>
-:root{--bg:#0b1020;--panel:#121a2d;--text:#e8eef9;--muted:#9baac3;--accent:#67e8c1;--line:#25324b;--blue:#8bb8ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#172444 0,transparent 45%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.05em}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}.hero{padding:92px 0 65px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;font-weight:700}.hero h1{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.1;margin:14px 0}.hero h1 span{color:var(--accent)}.hero p{max-width:780px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{padding:10px 16px;border:1px solid var(--accent);border-radius:10px;color:var(--accent);font-weight:700}.btn.primary{background:var(--accent);color:#07131a}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 65px}.stat,.card,.skill{background:linear-gradient(160deg,#151f35,#101728);border:1px solid var(--line);border-radius:16px;padding:20px}.stat strong{font-size:1.4rem;display:block}.stat small{color:var(--muted)}section{padding:30px 0 45px}.section-title{font-size:1.65rem;margin:0 0 8px}.intro{color:var(--muted);margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card h3{margin:0 0 4px}.card h4{margin:0;color:var(--accent);font-weight:600}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tag{border:1px solid #34435d;background:#19243a;padding:4px 10px;border-radius:99px;font-size:.82rem;color:#c8d5e9}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill h3{margin-top:0}.skill p{color:var(--muted);margin-bottom:0}.timeline{border-left:1px solid var(--line);margin-left:8px;padding-left:24px;display:grid;gap:18px}.timeline .card{position:relative}.timeline .card:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);left:-30px;top:25px}.date{font-size:.85rem;color:var(--muted)}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);text-align:center}.top{position:fixed;bottom:18px;right:18px;background:var(--accent);color:#07131a;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-weight:800}@media(max-width:720px){.grid,.skills{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.nav{align-items:flex-start;gap:15px;flex-direction:column}.hero{padding:60px 0 40px}.navlinks{gap:12px}}
-@media print{body{background:white;color:#111}.nav,.actions,.top{display:none}.card,.skill,.stat{background:white;color:#111;border:1px solid #ddd;break-inside:avoid}.hero p,.intro,.card p,.card li,.skill p,.date{color:#333}.tag{background:white;color:#333}}
+/* ---------- Tokens ---------- */
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --panel: #121a2d;
+  --text: #e8eef9;
+  --muted: #9baac3;
+  --accent: #67e8c1;
+  --line: #25324b;
+  --blue: #8bb8ff;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 16px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 20% 0%, #172444 0, transparent 45%), var(--bg);
+  color: var(--text);
+  font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+h1, h2, h3 { text-wrap: balance; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.skip-link {
+  position: absolute; left: 12px; top: -48px; z-index: 10;
+  background: var(--accent); color: #07131a; padding: 8px 14px; border-radius: 8px; font-weight: 700;
+}
+.skip-link:focus { top: 12px; text-decoration: none; }
+.wrap { width: min(1080px, 92%); margin: auto; }
+section { padding: 30px 0 45px; }
+
+/* ---------- Header / nav ---------- */
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.brand { font-weight: 800; letter-spacing: .05em; }
+.navlinks { display: flex; gap: 20px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
+
+/* ---------- Hero ---------- */
+.hero { padding: 92px 0 65px; }
+.eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .16em; font-size: .8rem; font-weight: 700; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 4.8rem); line-height: 1.1; margin: 14px 0; }
+.hero h1 span { color: var(--accent); }
+.hero p { max-width: 780px; color: var(--muted); font-size: 1.12rem; }
+.actions { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+.btn {
+  padding: 10px 16px; border: 1px solid var(--accent); border-radius: 10px;
+  color: var(--accent); font-weight: 700;
+}
+.btn:hover { text-decoration: none; background: rgba(103, 232, 193, .12); }
+.btn.primary { background: var(--accent); color: #07131a; }
+.btn.primary:hover { background: #8ff0d3; }
+/* <button class="btn"> would otherwise render with the browser's default grey fill */
+button.btn { background: transparent; font: inherit; font-weight: 700; cursor: pointer; }
+
+/* ---------- Cards ---------- */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0 65px; }
+.stat, .card, .skill {
+  background: linear-gradient(160deg, #151f35, #101728);
+  border: 1px solid var(--line); border-radius: 16px; padding: 20px;
+}
+.stat strong { font-size: 1.4rem; display: block; }
+.stat small { color: var(--muted); }
+.section-title { font-size: 1.65rem; margin: 0 0 8px; }
+.intro { color: var(--muted); margin-bottom: 24px; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.card h3 { margin: 0 0 4px; }
+.card h4 { margin: 0; color: var(--accent); font-weight: 600; }
+.card p, .card li { color: var(--muted); }
+.card ul { padding-left: 20px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tag { border: 1px solid #34435d; background: #19243a; padding: 4px 10px; border-radius: 99px; font-size: .82rem; color: #c8d5e9; }
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.skill h3 { margin-top: 0; }
+.skill p { color: var(--muted); margin-bottom: 0; }
+
+/* ---------- Timeline ---------- */
+.timeline { border-left: 1px solid var(--line); margin-left: 8px; padding-left: 24px; display: grid; gap: 18px; }
+.timeline .card { position: relative; }
+.timeline .card::before {
+  content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent); left: -30px; top: 25px;
+}
+.date { font-size: .85rem; color: var(--muted); }
+
+/* ---------- Footer / back-to-top ---------- */
+.footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); text-align: center; }
+.top {
+  position: fixed; bottom: 18px; right: 18px; width: 42px; height: 42px;
+  display: grid; place-items: center; border-radius: 50%;
+  background: var(--accent); color: #07131a; font-weight: 800;
+}
+.top:hover { text-decoration: none; background: #8ff0d3; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 720px) {
+  .grid, .skills, .stats { grid-template-columns: 1fr; }
+  .nav { align-items: flex-start; gap: 15px; flex-direction: column; }
+  .hero { padding: 60px 0 40px; }
+  .navlinks { gap: 12px; }
+}
+
+/* ---------- Print (resume mode) ---------- */
+@page { margin: 14mm; }
+@media print {
+  body { background: #fff; color: #111; }
+  .skip-link, .nav, .actions, .top { display: none; }
+  .card, .skill, .stat { background: #fff; color: #111; border: 1px solid #ddd; break-inside: avoid; }
+  .hero { padding: 0 0 16px; }
+  .hero p, .intro, .card p, .card li, .skill p, .date, .stat small, .footer { color: #333; }
+  .eyebrow, .hero h1 span, .card h4, a { color: #0b6b52; }
+  .tag { background: #fff; color: #333; border-color: #ccc; }
+  .timeline { border-left-color: #ccc; }
+  .timeline .card::before { background: #0b6b52; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .8em; color: #555; }
+}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="wrap">
-<header class="nav"><div class="brand">VISHNU / ENGINEERING</div><nav class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a></nav></header>
-<main>
+<header class="nav">
+  <div class="brand">VISHNU / ENGINEERING</div>
+  <nav class="navlinks" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#focus">Focus</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
 <section class="hero" id="about">
-<div class="eyebrow">Software Engineer · Senior Site Reliability Engineer</div>
-<h1>Building reliable systems<br>with <span>software & cloud.</span></h1>
-<p>Software engineer and SRE working across Python, AWS, serverless architecture, observability, automation and secure cloud platforms. Focused on engineering pragmatic solutions, operating resilient systems and simplifying delivery through automation.</p>
-<div class="actions"><a class="btn primary" href="#experience">Explore experience ↓</a><a class="btn" href="https://github.com/vishnusripranav08july2002-beep">GitHub ↗</a><button class="btn" onclick="window.print()">Print / Save PDF</button></div>
+  <div class="eyebrow">Software Engineer · Senior Site Reliability Engineer</div>
+  <h1>Building reliable systems<br>with <span>software &amp; cloud.</span></h1>
+  <p>Software engineer and SRE working across Python, AWS, serverless architecture, observability, automation and secure cloud platforms. Focused on engineering pragmatic solutions, operating resilient systems and simplifying delivery through automation.</p>
+  <div class="actions">
+    <a class="btn primary" href="#experience">Explore experience ↓</a>
+    <a class="btn" rel="me" href="https://github.com/vishnusripranav08july2002-beep">GitHub ↗</a>
+    <!-- Revealed by the script below; a dead button is worse than no button when JS is off -->
+    <button class="btn" type="button" id="print-btn" hidden>Print / Save PDF</button>
+  </div>
 </section>
-<div class="stats"><div class="stat"><strong>Software + SRE</strong><small>Engineering mindset from development through operations</small></div><div class="stat"><strong>AWS & Cloud</strong><small>Serverless, infrastructure, automation and monitoring</small></div><div class="stat"><strong>Python</strong><small>APIs, automation, integrations and data workflows</small></div></div>
-<section id="experience"><h2 class="section-title">Experience</h2><p class="intro">Engineering systems, cloud infrastructure and production reliability.</p>
-<div class="timeline">
-<article class="card"><div class="date">Current</div><h3>Senior Site Reliability Engineer</h3><h4>Trimble · Trimble Cloud / TID</h4><ul><li>Contribute to a centralized identity and access platform for Trimble applications, supporting authentication, authorization, user lifecycle and federation workflows.</li><li>Work across AWS serverless services, infrastructure-as-code, CI/CD pipelines, observability and reliability engineering.</li><li>Support secure delivery and operations across commercial cloud and FedRAMP/GovCloud environments.</li><li>Work with monitoring and incident visibility tooling, including New Relic, and explore automation-assisted operational workflows.</li><li>Contribute to email delivery, configuration, monitoring, access management and reliability topics in cloud-based services.</li></ul><div class="tags"><span class="tag">AWS</span><span class="tag">GovCloud / FedRAMP</span><span class="tag">SRE</span><span class="tag">New Relic</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">GitLab CI</span><span class="tag">Terraform / SAM</span></div></article>
-<article class="card"><div class="date">Previous experience · ~3.9 years</div><h3>Software Engineer</h3><h4>IDP</h4><ul><li>Developed and supported Python-based data processing, APIs, event-driven integrations and cloud workflows.</li><li>Built data orchestration and ETL pipelines using AWS services and Python data tooling.</li><li>Worked with event-based integrations, webhooks, messaging, monitoring and infrastructure automation.</li><li>Delivered application and data solutions with attention to maintainability, operational visibility and deployment workflows.</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">AWS</span><span class="tag">SQL</span><span class="tag">Terraform</span><span class="tag">Docker</span><span class="tag">Splunk</span></div></article>
-</div></section>
-<section id="projects"><h2 class="section-title">Selected engineering projects</h2><p class="intro">Representative projects and systems from professional engineering experience.</p>
-<div class="grid">
-<article class="card"><h3>SCC Data Platform</h3><p>Cloud-based data processing pipeline integrating event-driven orchestration, containerized processing and monitoring.</p><ul><li>Orchestrated workflows with EventBridge and AWS Batch.</li><li>Used Fargate-based workloads for processing.</li><li>Monitoring and troubleshooting with CloudWatch and Splunk.</li><li>Infrastructure managed through Terraform.</li></ul><div class="tags"><span class="tag">EventBridge</span><span class="tag">AWS Batch</span><span class="tag">Fargate</span><span class="tag">Terraform</span></div></article>
-<article class="card"><h3>IELTS Exam Orchestration</h3><p>Integration and workflow automation for exam booking and examiner matching processes.</p><ul><li>Worked on booking and examiner-matching workflow integrations.</li><li>Integrated external systems through webhooks.</li><li>Used SQS and SNS for messaging and asynchronous processing.</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">AWS SQS</span><span class="tag">SNS</span><span class="tag">Webhooks</span></div></article>
-<article class="card"><h3>Currency Converter API</h3><p>FastAPI microservice integrating exchange-rate data and a rolling historical data store.</p><ul><li>Integrated an external exchange-rate API.</li><li>Designed a rolling 90-day currency-rate storage workflow.</li><li>Built service functionality using Python and FastAPI.</li></ul><div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">SQL</span></div></article>
-<article class="card"><h3>Identity & Transactional Email Reliability</h3><p>Reliability and secure cloud operations across identity-related services and transactional email infrastructure.</p><ul><li>Worked with SES, DNS email authentication concepts and delivery monitoring.</li><li>Investigated observability, alerting, infrastructure and cloud configuration.</li><li>Worked within security-conscious and compliance-oriented environments.</li></ul><div class="tags"><span class="tag">SES</span><span class="tag">SPF</span><span class="tag">DKIM</span><span class="tag">DMARC</span><span class="tag">Route 53</span></div></article>
-</div></section>
-<section id="skills"><h2 class="section-title">Technical toolkit</h2><p class="intro">Technologies and engineering practices across development, cloud and reliability.</p>
-<div class="skills">
-<div class="skill"><h3>Languages & APIs</h3><p>Python · SQL · REST APIs · FastAPI · Flask · Django · Webhooks</p></div>
-<div class="skill"><h3>AWS & Cloud</h3><p>Lambda · S3 · EC2 · Glue · DMS · API Gateway · SQS · SNS · Batch · Fargate · EventBridge · CloudWatch · DynamoDB · SES · Route 53 · AppConfig · Cognito</p></div>
-<div class="skill"><h3>Infrastructure & CI/CD</h3><p>Terraform · AWS SAM · Docker · Jenkins · GitHub Actions · GitLab CI · Git</p></div>
-<div class="skill"><h3>Observability</h3><p>New Relic · Splunk · CloudWatch · Logs · Metrics · Alerting · Incident troubleshooting</p></div>
-<div class="skill"><h3>Data & Processing</h3><p>PySpark · pandas · NumPy · AWS Glue · ETL · PostgreSQL</p></div>
-<div class="skill"><h3>Engineering practices</h3><p>Automation · Distributed systems · Event-driven architecture · Reliability · Security-conscious development · Infrastructure as Code</p></div>
-</div></section>
-<section id="certifications"><h2 class="section-title">Certifications & professional development</h2>
-<div class="grid">
-<article class="card"><h3>Neo4j Certified Professional</h3><p>Certified · August 2025</p></article>
-<article class="card"><h3>FinOps Practitioner</h3><p>Certification · March 2025 – March 2027</p></article>
-<article class="card"><h3>Workato Pro I, II & III</h3><p>Certification track · October 2024 – October 2026</p></article>
-</div></section>
-<section id="focus"><h2 class="section-title">Current areas of focus</h2><div class="card"><ul><li>Deepening platform architecture and product knowledge.</li><li>Improving CI/CD workflows, cloud observability and reliability practices.</li><li>Exploring agentic operations, AI-assisted support investigations and MCP-based integrations.</li><li>Continuing to grow as a software engineer with strong production and reliability ownership.</li></ul></div></section>
+
+<div class="stats">
+  <div class="stat"><strong>Software + SRE</strong><small>Engineering mindset from development through operations</small></div>
+  <div class="stat"><strong>AWS &amp; Cloud</strong><small>Serverless, infrastructure, automation and monitoring</small></div>
+  <div class="stat"><strong>Python</strong><small>APIs, automation, integrations and data workflows</small></div>
+</div>
+
+<section id="experience" aria-labelledby="experience-title">
+  <h2 class="section-title" id="experience-title">Experience</h2>
+  <p class="intro">Engineering systems, cloud infrastructure and production reliability.</p>
+  <div class="timeline">
+    <article class="card">
+      <div class="date">Current</div>
+      <h3>Senior Site Reliability Engineer</h3>
+      <h4>Trimble · Trimble Cloud / TID</h4>
+      <ul>
+        <li>Contribute to a centralized identity and access platform for Trimble applications, supporting authentication, authorization, user lifecycle and federation workflows.</li>
+        <li>Work across AWS serverless services, infrastructure-as-code, CI/CD pipelines, observability and reliability engineering.</li>
+        <li>Support secure delivery and operations across commercial cloud and FedRAMP/GovCloud environments.</li>
+        <li>Work with monitoring and incident visibility tooling, including New Relic, and explore automation-assisted operational workflows.</li>
+        <li>Contribute to email delivery, configuration, monitoring, access management and reliability topics in cloud-based services.</li>
+      </ul>
+      <div class="tags"><span class="tag">AWS</span><span class="tag">GovCloud / FedRAMP</span><span class="tag">SRE</span><span class="tag">New Relic</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">GitLab CI</span><span class="tag">Terraform / SAM</span></div>
+    </article>
+    <article class="card">
+      <div class="date">Previous experience · ~3.9 years</div>
+      <h3>Software Engineer</h3>
+      <h4>IDP</h4>
+      <ul>
+        <li>Developed and supported Python-based data processing, APIs, event-driven integrations and cloud workflows.</li>
+        <li>Built data orchestration and ETL pipelines using AWS services and Python data tooling.</li>
+        <li>Worked with event-based integrations, webhooks, messaging, monitoring and infrastructure automation.</li>
+        <li>Delivered application and data solutions with attention to maintainability, operational visibility and deployment workflows.</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">AWS</span><span class="tag">SQL</span><span class="tag">Terraform</span><span class="tag">Docker</span><span class="tag">Splunk</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="projects-title">
+  <h2 class="section-title" id="projects-title">Selected engineering projects</h2>
+  <p class="intro">Representative projects and systems from professional engineering experience.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>SCC Data Platform</h3>
+      <p>Cloud-based data processing pipeline integrating event-driven orchestration, containerized processing and monitoring.</p>
+      <ul>
+        <li>Orchestrated workflows with EventBridge and AWS Batch.</li>
+        <li>Used Fargate-based workloads for processing.</li>
+        <li>Monitoring and troubleshooting with CloudWatch and Splunk.</li>
+        <li>Infrastructure managed through Terraform.</li>
+      </ul>
+      <div class="tags"><span class="tag">EventBridge</span><span class="tag">AWS Batch</span><span class="tag">Fargate</span><span class="tag">Terraform</span></div>
+    </article>
+    <article class="card">
+      <h3>IELTS Exam Orchestration</h3>
+      <p>Integration and workflow automation for exam booking and examiner matching processes.</p>
+      <ul>
+        <li>Worked on booking and examiner-matching workflow integrations.</li>
+        <li>Integrated external systems through webhooks.</li>
+        <li>Used SQS and SNS for messaging and asynchronous processing.</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">AWS SQS</span><span class="tag">SNS</span><span class="tag">Webhooks</span></div>
+    </article>
+    <article class="card">
+      <h3>Currency Converter API</h3>
+      <p>FastAPI microservice integrating exchange-rate data and a rolling historical data store.</p>
+      <ul>
+        <li>Integrated an external exchange-rate API.</li>
+        <li>Designed a rolling 90-day currency-rate storage workflow.</li>
+        <li>Built service functionality using Python and FastAPI.</li>
+      </ul>
+      <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">SQL</span></div>
+    </article>
+    <article class="card">
+      <h3>Identity &amp; Transactional Email Reliability</h3>
+      <p>Reliability and secure cloud operations across identity-related services and transactional email infrastructure.</p>
+      <ul>
+        <li>Worked with SES, DNS email authentication concepts and delivery monitoring.</li>
+        <li>Investigated observability, alerting, infrastructure and cloud configuration.</li>
+        <li>Worked within security-conscious and compliance-oriented environments.</li>
+      </ul>
+      <div class="tags"><span class="tag">SES</span><span class="tag">SPF</span><span class="tag">DKIM</span><span class="tag">DMARC</span><span class="tag">Route 53</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skills-title">
+  <h2 class="section-title" id="skills-title">Technical toolkit</h2>
+  <p class="intro">Technologies and engineering practices across development, cloud and reliability.</p>
+  <div class="skills">
+    <div class="skill"><h3>Languages &amp; APIs</h3><p>Python · SQL · REST APIs · FastAPI · Flask · Django · Webhooks</p></div>
+    <div class="skill"><h3>AWS &amp; Cloud</h3><p>Lambda · S3 · EC2 · Glue · DMS · API Gateway · SQS · SNS · Batch · Fargate · EventBridge · CloudWatch · DynamoDB · SES · Route 53 · AppConfig · Cognito</p></div>
+    <div class="skill"><h3>Infrastructure &amp; CI/CD</h3><p>Terraform · AWS SAM · Docker · Jenkins · GitHub Actions · GitLab CI · Git</p></div>
+    <div class="skill"><h3>Observability</h3><p>New Relic · Splunk · CloudWatch · Logs · Metrics · Alerting · Incident troubleshooting</p></div>
+    <div class="skill"><h3>Data &amp; Processing</h3><p>PySpark · pandas · NumPy · AWS Glue · ETL · PostgreSQL</p></div>
+    <div class="skill"><h3>Engineering practices</h3><p>Automation · Distributed systems · Event-driven architecture · Reliability · Security-conscious development · Infrastructure as Code</p></div>
+  </div>
+</section>
+
+<section id="certifications" aria-labelledby="certifications-title">
+  <h2 class="section-title" id="certifications-title">Certifications &amp; professional development</h2>
+  <div class="grid">
+    <article class="card"><h3>Neo4j Certified Professional</h3><p>Certified · August 2025</p></article>
+    <article class="card"><h3>FinOps Practitioner</h3><p>Certification · March 2025 – March 2027</p></article>
+    <article class="card"><h3>Workato Pro I, II &amp; III</h3><p>Certification track · October 2024 – October 2026</p></article>
+  </div>
+</section>
+
+<section id="focus" aria-labelledby="focus-title">
+  <h2 class="section-title" id="focus-title">Current areas of focus</h2>
+  <div class="card">
+    <ul>
+      <li>Deepening platform architecture and product knowledge.</li>
+      <li>Improving CI/CD workflows, cloud observability and reliability practices.</li>
+      <li>Exploring agentic operations, AI-assisted support investigations and MCP-based integrations.</li>
+      <li>Continuing to grow as a software engineer with strong production and reliability ownership.</li>
+    </ul>
+  </div>
+</section>
+
 </main>
+
 <footer class="footer">Designed as a lightweight, responsive engineering portfolio · <a href="https://github.com/vishnusripranav08july2002-beep">GitHub</a></footer>
-</div><a class="top" href="#" aria-label="Back to top">↑</a>
-</body></html>
+</div>
+<a class="top" href="#" aria-label="Back to top">↑</a>
+
+<script>
+  var printBtn = document.getElementById('print-btn');
+  if (printBtn) {
+    printBtn.hidden = false;
+    printBtn.addEventListener('click', function () { window.print(); });
+  }
+</script>
+</body>
+</html>
